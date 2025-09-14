@@ -39,7 +39,11 @@ app.post("/create-order", async (req, res) => {
         customer_email: email,
         customer_phone: phone,
         customer_name: name,
-      },
+        year: year,
+        college: college,
+        branch: branch,
+        },
+
       order_meta: {
         return_url: "https://your-frontend-site.com/success", // optional
       },
